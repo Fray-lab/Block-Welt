@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blackwell – Das Spiel | Info</title>
+<title>Block Welt – Das Spiel | Info</title>
 <style>
   :root{
-    --bg:#0a0e17;
+    --bg:#0d1117;
     --bg2:#111827;
-    --card:#151d2e;
-    --accent:#00e5ff;
-    --accent2:#7c3aed;
-    --text:#e5e9f0;
-    --muted:#8b96a8;
-    --border:rgba(0,229,255,.18);
+    --card:#161e2e;
+    --accent:#3fb950;
+    --accent2:#58a6ff;
+    --text:#e6edf3;
+    --muted:#8b949e;
+    --border:rgba(88,166,255,.18);
   }
   *{margin:0;padding:0;box-sizing:border-box;}
   body{
@@ -23,20 +23,18 @@
     line-height:1.7;
     overflow-x:hidden;
   }
-  /* Hintergrund-Glow */
   body::before{
     content:"";
     position:fixed;inset:0;z-index:-1;
     background:
-      radial-gradient(circle at 15% 20%,rgba(124,58,237,.22),transparent 45%),
-      radial-gradient(circle at 85% 75%,rgba(0,229,255,.18),transparent 45%);
+      radial-gradient(circle at 15% 20%,rgba(63,185,80,.18),transparent 45%),
+      radial-gradient(circle at 85% 75%,rgba(88,166,255,.18),transparent 45%);
   }
-  /* NAV */
   nav{
     position:sticky;top:0;z-index:50;
     display:flex;justify-content:space-between;align-items:center;
     padding:1rem 2rem;
-    background:rgba(10,14,23,.75);
+    background:rgba(13,17,23,.78);
     backdrop-filter:blur(12px);
     border-bottom:1px solid var(--border);
   }
@@ -47,7 +45,6 @@
   }
   nav a.navlink{color:var(--muted);text-decoration:none;margin-left:1.5rem;font-size:.95rem;transition:.2s;}
   nav a.navlink:hover{color:var(--accent);}
-  /* HERO */
   header.hero{
     text-align:center;padding:6rem 1.5rem 4rem;
     animation:fadeUp .9s ease both;
@@ -75,17 +72,15 @@
   }
   .btn-primary{
     background:linear-gradient(90deg,var(--accent),var(--accent2));
-    color:#0a0e17;
+    color:#0d1117;
   }
-  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,229,255,.35);}
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(63,185,80,.35);}
   .btn-ghost{border:1px solid var(--border);color:var(--text);}
   .btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-3px);}
-  /* SECTIONS */
   section{max-width:1080px;margin:0 auto;padding:4rem 1.5rem;}
   .section-title{font-size:2rem;margin-bottom:.5rem;font-weight:800;}
   .section-title span{color:var(--accent);}
   .section-desc{color:var(--muted);margin-bottom:2.5rem;max-width:640px;}
-  /* FEATURE GRID */
   .grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
   .card{
     background:var(--card);
@@ -96,7 +91,6 @@
   .card .icon{font-size:1.8rem;margin-bottom:.8rem;}
   .card h3{margin-bottom:.5rem;font-size:1.15rem;}
   .card p{color:var(--muted);font-size:.95rem;}
-  /* STEPS */
   .steps{counter-reset:step;display:grid;gap:1.2rem;}
   .step{
     display:flex;gap:1.2rem;align-items:flex-start;
@@ -108,17 +102,17 @@
     flex-shrink:0;width:38px;height:38px;border-radius:50%;
     display:grid;place-items:center;font-weight:800;
     background:linear-gradient(135deg,var(--accent),var(--accent2));
-    color:#0a0e17;
+    color:#0d1117;
   }
   .step h4{margin-bottom:.25rem;}
   .step p{color:var(--muted);font-size:.95rem;}
   code{
-    background:rgba(0,229,255,.1);color:var(--accent);
-    padding:.15rem .45rem;borderborder-radius:5px;font-size:.88em;
+    background:rgba(88,166,255,.1);color:var(--accent2);
+    padding:.15rem .45rem;border-radius:5px;font-size:.88em;
+    word-break:break-all;
   }
-  /* FAQ */
   details{
-    background:var(--card);:1px solid var(--border);
+    background:var(--card);border:1px solid var(--border);
     border-radius:12px;padding:1.1rem 1.4rem;margin-bottom:.9rem;
     transition:.2s;
   }
@@ -127,7 +121,6 @@
   summary::after{content:"+";color:var(--accent);font-size:1.4rem;transition:.3s;}
   details[open] summary::after{transform:rotate(45deg);}
   details p{color:var(--muted);margin-top:.8rem;font-size:.95rem;}
-  /* FOOTER */
   footer{
     text-align:center;padding:3rem 1.5rem;color:var(--muted);
     border-top:1px solid var(--border);font-size:.9rem;
@@ -144,7 +137,7 @@
 <body>
 
 <nav>
-  <div class="logo">BLACKWELL</div>
+  <div class="logo">BLOCK WELT</div>
   <div>
     <a class="navlink" href="#features">Features</a>
     <a class="navlink" href="#howto">Anleitung</a>
@@ -155,30 +148,30 @@
 
 <header class="hero">
   <span class="tag">Web Game · GitHub Pages</span>
-  <h1>BLACKWELL</h1>
+  <h1>BLOCK WELT</h1>
   <p class="sub">
-    Ein rätselhaftes Browser-Spiel – komplett im Browser spielbar, ohne Installation,
-    ohne Download. Tauche ein in eine Welt voller Logik, Strategie und Atmosphäre.
+    Baue, gestalte und erkunde deine eigene Welt aus Blöcken – direkt im Browser,
+    ohne Installation, ohne Download. Einfach den Link öffnen und losbauen.
   </p>
   <div class="btn-row">
-    <a href="https://DEIN-USERNAME.github.io/DEIN-REPO/" class="btn btn-primary">▶ Jetzt spielen</a>
-    <a href="https://github.com/DEIN-USERNAME/DEIN-REPO" class="btn btn-ghost">Quellcode auf GitHub</a>
+    <a href="https://fray-lab.github.io/Block-Welt/" class="btn btn-primary">▶ Jetzt spielen</a>
+    <a href="https://github.com/Fray-lab/Block-Welt" class="btn btn-ghost">Quellcode auf GitHub</a>
   </div>
 </header>
 
 <section id="features">
-  <h2 class="section-title">Was macht <span>Blackwell</span> besonders?</h2>
+  <h2 class="section-title">Was macht <span>Block Welt</span> besonders?</h2>
   <p class="section-desc">Ein Spiel, das ohne Downloads funktioniert – direkt im Browser, auf jedem Gerät.</p>
   <div class="grid">
     <div class="card">
-      <div class="icon">🎮</div>
-      <h3>Sofort spielbar</h3>
-      <p>Keine Installation, kein Account. Einfach den Link öffnen und loslegen – direkt im Browser.</p>
+      <div class="icon">🧱</div>
+      <h3>Baue deine Welt</h3>
+      <p>Setze Blöcke, erschaffe Strukturen und gestalte deine eigene Welt ganz nach deinen Vorstellungen.</p>
     </div>
     <div class="card">
-      <div class="icon">🧠</div>
-      <h3>Knifflige Rätsel</h3>
-      <p>Durchdachte Mechaniken, die Logik und Vorausplanung fordern – jeder Zug zählt.</p>
+      <div class="icon">🎮</div>
+      <h3>Sofort spielbar</h3>
+      <p>Keine Installation, kein Account. Einfach den Link öffnen und direkt im Browser loslegen.</p>
     </div>
     <div class="card">
       <div class="icon">📱</div>
@@ -193,42 +186,42 @@
     <div class="card">
       <div class="icon">🌐</div>
       <h3>Open Source</h3>
-      <p>Der komplette Code ist auf GitHub einsehbar, forkbar und nachvollziehbar.</p>
+      <p>Der komplette Code ist auf GitHub einsehbar, forkbar und frei nachvollziehbar.</p>
     </div>
     <div class="card">
       <div class="icon">🚀</div>
       <h3>GitHub Pages</h3>
-      <p>Automatisch über GitHub Pages gehostet – kostenlos und jederzeit verfügbar.</p>
+      <p>Automatisch über GitHub Pages gehostet – kostenlos und jederzeit online verfügbar.</p>
     </div>
   </div>
 </section>
 
 <section id="howto">
   <h2 class="section-title">So <span>spielst</span> du</h2>
-  <p class="section-desc">In wenigen Schritten bist du mitten im Spiel.</p>
+  <p class="section-desc">In wenigen Schritten bist du mitten in deiner Block Welt.</p>
   <div class="steps">
     <div class="step">
       <div>
         <h4>Link öffnen</h4>
-        <p>Rufe die Spielseite über deinen Browser auf: <code>dein-username.github.io/dein-repo</code></p>
+        <p>Rufe die Spielseite über deinen Browser auf: <code>fray-lab.github.io/Block-Welt</code></p>
       </div>
     </div>
     <div class="step">
       <div>
         <h4>Steuerung</h4>
-        <p>Nutze Maus oder Touch – die Interaktionen sind intuitiv und selbsterklärend.</p>
+        <p>Nutze Maus, Tastatur oder Touch – die Interaktionen sind intuitiv und selbsterklärend.</p>
       </div>
     </div>
     <div class="step">
       <div>
-        <h4>Spielziel</h4>
-        <p>Löse die Aufgaben Schritt für Schritt. Jede gelöste Aufgabe schaltet neue Möglichkeiten frei.</p>
+        <h4>Bauen & Gestalten</h4>
+        <p>Wähle Blöcke aus und platziere sie in deiner Welt. Erschaffe Gebäude, Landschaften und mehr.</p>
       </div>
     </div>
     <div class="step">
       <div>
         <h4>Fortschritt</h4>
-        <p>Dein Spielstand bleibt lokal in deinem Browser gespeichert (localStorage) – kein Login nötig.</p>
+        <p>Deine Welt wird lokal in deinem Browser gespeichert (localStorage) – kein Login nötig.</p>
       </div>
     </div>
   </div>
@@ -240,7 +233,7 @@
 
   <details>
     <summary>Brauche ich einen Account?</summary>
-    <p>Nein. Blackwell läuft komplett ohne Registrierung. Dein Fortschritt wird lokal im Browser gespeichert.</p>
+    <p>Nein. Block Welt läuft komplett ohne Registrierung. Deine Welt wird lokal im Browser gespeichert.</p>
   </details>
   <details>
     <summary>Auf welchen Geräten funktioniert das Spiel?</summary>
@@ -252,25 +245,25 @@
   </details>
   <details>
     <summary>Kann ich am Spiel mitwirken?</summary>
-    <p>Gerne! Forke das Repository, reiche Pull Requests ein oder melde Bugs über die GitHub Issues.</p>
+    <p>Gerne! Forke das <a href="https://github.com/Fray-lab/Block-Welt" style="color:var(--accent);">Repository</a>, reiche Pull Requests ein oder melde Bugs über die GitHub Issues.</p>
   </details>
   <details>
-    <summary>Warum „Blackwell"?</summary>
-    <p>Der Name steht für die düstere, geheimnisvolle Atmosphäre des Spiels – eine Hommage an klassische Rätselspiele.</p>
+    <summary>Wo finde ich den Quellcode?</summary>
+    <p>Der komplette Code liegt auf GitHub: <a href="https://github.com/Fray-lab/Block-Welt" style="color:var(--accent);">github.com/Fray-lab/Block-Welt</a></p>
   </details>
 </section>
 
 <section id="play" style="text-align:center;">
-  <h2 class="section-title">Bereit für die <span>Herausforderung?</span></h2>
+  <h2 class="section-title">Bereit zum <span>Bauen?</span></h2>
   <p class="section-desc" style="margin-left:auto;margin-right:auto;">Klick auf den Button und starte direkt im Browser.</p>
-  <a href="https://DEIN-USERNAME.github.io/DEIN-REPO/" class="btn btn-primary" style="font-size:1.1rem;padding:1.1rem 2.8rem;">▶ Blackwell spielen</a>
+  <a href="https://fray-lab.github.io/Block-Welt/" class="btn btn-primary" style="font-size:1.1rem;padding:1.1rem 2.8rem;">▶ Block Welt spielen</a>
 </section>
 
 <footer>
-  <p>© 2025 Blackwell · Erstellt mit ❤ und GitHub Pages</p>
+  <p>© 2025 Block Welt · Erstellt mit ❤ und GitHub Pages</p>
   <p style="margin-top:.5rem;">
-    <a href="https://github.com/DEIN-USERNAME/DEIN-REPO">GitHub</a> ·
-    <a href="https://github.com/DEIN-USERNAME/DEIN-REPO/issues">Feedback</a>
+    <a href="https://github.com/Fray-lab/Block-Welt">GitHub</a> ·
+    <a href="https://github.com/Fray-lab/Block-Welt/issues">Feedback &amp; Bugs</a>
   </p>
 </footer>
 
